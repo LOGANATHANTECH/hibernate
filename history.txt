@@ -1,0 +1,17 @@
+git init
+git git branch -M main
+git remote add origin https://github.com/loganathanofficial/Django.git
+git status
+git add .
+git status
+git push origin main
+git branch
+git branch -M main
+git branch
+git push -u origin main
+git commit -m "testing the using two git account "
+git add .
+git push origin main
+git status
+git log
+doskey /history > history.txt
